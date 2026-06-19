@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Local development database
+db.sqlite3
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env
+
+# Sensitive environment variables / secrets
+.env
+
+# Media and Static folders (if generated locally)
+/media/
+/staticfiles/
+media/
+
+# JetBrains / VS Code project settings
+.idea/
+.vscode/

@@ -1,0 +1,6 @@
+<div class="task-card">
+    <h3>{{ task.title }}</h3>
+    <p>{{ task.description|truncatewords:20 }}</p>
+    <p>Status: {{ task.get_status_display }}</p>
+    <a href="{% url 'task_detail' task.pk %}">View</a>
+</div>

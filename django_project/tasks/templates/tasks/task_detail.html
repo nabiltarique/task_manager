@@ -1,0 +1,13 @@
+{% extends 'tasks/base.html' %}
+
+{% block content %}
+<div class="task-card">
+    <h1>{{ task.title }}</h1>
+    <p>{{ task.description }}</p>
+    <p>Status: {{ task.get_status_display }}</p>
+    <p>Due Date: {{ task.due_date }}</p>
+
+    <a href="{% url 'task_edit' task.pk %}">Edit</a>
+    <a href="{% url 'task_delete' task.pk %}">Delete</a>
+</div>
+{% endblock %}
